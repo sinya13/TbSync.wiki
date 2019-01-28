@@ -2,7 +2,7 @@
 
 Добро пожаловать на вики-страницы TbSync.
 
-TbSync is a central user interface to manage cloud accounts and to synchronize their contact, task and calendar information with Thunderbird. For example accounts from outlook.com, Office 365, Exchange, fruux.com, Nextcloud, ownCloud and many more. Its main objective is to simplify the setup process for such accounts. The following providers (protocols) are currently supported:
+TbSync - это центральный пользовательский интерфейс для управления облачными учетными записями и синхронизации их контактов, задач и календарной информации с Thunderbird. Например, учетные записи с outlook.com, Office 365, Exchange, fruux.com, Nextcloud, ownCloud и многие другие. Его основная задача - упростить процесс настройки таких учетных записей. В настоящее время поддерживаются следующие провайдеры (протоколы):
 
     * Exchange ActiveSync (EAS v2.5 & v14.0), via "EAS-4-TbSync":https://github.com/jobisoft/EAS-4-TbSync
     * CalDAV & CardDAV, via "DAV-4-TbSync":https://github.com/jobisoft/DAV-4-TbSync
