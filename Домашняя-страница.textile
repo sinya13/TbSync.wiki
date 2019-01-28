@@ -1,6 +1,6 @@
 
 
-Welcome to the wiki pages of TbSync.
+Добро пожаловать на вики-страницы TbSync.
 
 TbSync is a central user interface to manage cloud accounts and to synchronize their contact, task and calendar information with Thunderbird. For example accounts from outlook.com, Office 365, Exchange, fruux.com, Nextcloud, ownCloud and many more. Its main objective is to simplify the setup process for such accounts. The following providers (protocols) are currently supported:
 
