@@ -1,1 +1,1 @@
-Welcome to the TbSync wiki!
+Добро пожаловать в TbSync wiki!
