@@ -2,7 +2,7 @@
 
 TbSync
 
-    * About
+    * "О TbSync":http
     * Get the latest version
     * Found a bug?
     * Support & feature requests
