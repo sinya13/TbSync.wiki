@@ -11,4 +11,4 @@ TbSync introduces a Sync API, which allows other addons to hook into TbSync, all
 
 If you want to start using TbSync right away, read the how-to-get-started guide or browse the Guides section for detailed usage descriptions.
 
-Если вам нравится TbSync и вы хотите поддержать его разработку, подумайте о "пожертвовании":https://www.paypal.me/johnbieling. Спасибо!
+Если вам нравится TbSync и вы хотите поддержать его разработку, подумайте о "пожертвовании":https://www.paypal.me/johnbieling автору. Спасибо!
