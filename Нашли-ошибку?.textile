@@ -8,8 +8,8 @@ If you can still reproduce the bug, please do the following to report it:
 
 !https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_Enable_debug_logging.png!
 
-#    reproduce the bug and describe your issue
+##    reproduce the bug and describe your issue
 
-#    Go to "TbSync Account Manager -> Help" and click on the icon next to the last line to send me the bug report via email:
+###    Go to "TbSync Account Manager -> Help" and click on the icon next to the last line to send me the bug report via email:
 
 !https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_Send_logs_by_mail.png!
