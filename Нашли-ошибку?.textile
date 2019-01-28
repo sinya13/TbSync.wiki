@@ -1,6 +1,6 @@
 
 
-If you have found a bug, there is a chance that it has already been fixed. So before reporting your bug, I kindly ask you to update TbSync to the "latest beta":https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel.
+Если вы нашли ошибку, есть вероятность, что она уже исправлена. Поэтому, прежде чем сообщать о вашей ошибке, я прошу вас обновить TbSync до "latest beta":https://github.com/jobisoft/TbSync/wiki/Get-the-latest-TbSync-version#beta-release-channel.
 
 Если вы все еще можете воспроизвести ошибку, пожалуйста, сделайте следующее, чтобы сообщить об этом:
 
