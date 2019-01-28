@@ -2,7 +2,7 @@
 
 TbSync
 
-    * "О TbSync":http
+    * "О TbSync":https://github.com/sinya13/TbSync/wiki/%D0%9E-TbSync
     * Get the latest version
     * Found a bug?
     * Support & feature requests
