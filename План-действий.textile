@@ -23,4 +23,4 @@
 
 *Другие:*
 
-    * Сделать адресную книгу TBSync / Exchange по умолчанию в Thunderbird (проблема № 49)
+    * Сделать адресную книгу TBSync / Exchange по умолчанию в Thunderbird ("проблема №49":https://github.com/jobisoft/TbSync/issues/49)
