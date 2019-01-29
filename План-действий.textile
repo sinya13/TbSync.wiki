@@ -5,7 +5,7 @@
     * DAV: проверка соединения
     ---------
     * TBSYNC: синхронизация после локальных изменений
-    * TBSYNC: cardbook support for dav and eas
+    * TBSYNC: поддержка адресной книги для dav и eas
     * EAS: push only if card changed... use TB-to-vCard and EAS-to-vCard
     * DAV: sogo/synology (тестовая площадка)
     ---------
