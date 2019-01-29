@@ -10,13 +10,13 @@ TbSync
 
 Провайдеры
 
-    * CalDAV & CardDAV
-    * Exchange ActiveSync
+    * "CalDAV & CardDAV":
+    * "Exchange ActiveSync":
 
 Руководства
 
     * "Руководство по началу работы":
-    * How to sync an existing Thunderbird calendar to a remote account
-    * How to use TbSync with self signed certificates?
-    * Advanced configurations
+    * "Как синхронизировать существующий календарь Thunderbird с удаленной учетной записью":
+    * "Как использовать TbSync с самоизданными сертификатами?":
+    * "Расширенные настройки":
 
