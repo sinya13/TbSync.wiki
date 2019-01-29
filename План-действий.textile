@@ -6,13 +6,13 @@
     ---------
     * TBSYNC: синхронизация после локальных изменений
     * TBSYNC: поддержка адресной книги для dav и eas
-    * EAS: push only if card changed... use TB-to-vCard and EAS-to-vCard
+    * EAS: синхронизация только если адресная книга изменилась... использовать TB-to-vCard и EAS-to-vCard
     * DAV: sogo/synology (тестовая площадка)
     ---------
-    * check lightning stuff on first usage, instead of in startup?
+    * проверять lightning содержимое при первом использовании, а не при запуске?
     * настраиваемый календарь и настраиваемая адресная книга с кнопками синхронизации
     ---------
-    * allow to set email identity
+    * разрешить устанавливать личность из электронной почты
     * EAS: Добавить поддержку для push-синхронизации ("heartbeat/ping":https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-phone/ff459598(v=technet.10))
     ---------
     * if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
