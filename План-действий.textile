@@ -1,4 +1,4 @@
-*Todo
+*Todo*
 
     DAV: icloud/groups
     DAV: oauth (google)
@@ -21,6 +21,6 @@
     improve handling of invites
     check capabilities.alarms.maxCount and capabilities.attachments.supported
 
-*Others:
+*Others:*
 
     Make TBSync/Exchange address book default in Thunderbird (issue #49)
