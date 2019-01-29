@@ -7,7 +7,7 @@
     * TBSYNC: синхронизация после локальных изменений
     * TBSYNC: cardbook support for dav and eas
     * EAS: push only if card changed... use TB-to-vCard and EAS-to-vCard
-    * DAV: sogo/synology (test site)
+    * DAV: sogo/synology (тестовая площадка)
     ---------
     * check lightning stuff on first usage, instead of in startup?
     * настраиваемый календарь и настраиваемая адресная книга с кнопками синхронизации
