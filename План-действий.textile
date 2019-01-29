@@ -16,10 +16,10 @@
     * EAS: Добавить поддержку для push-синхронизации ("heartbeat/ping":https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-phone/ff459598(v=technet.10))
     ---------
     * if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
-    * add support for DeadOccur and Regenerate (or at least do not change the values)
+    * добавить поддержку DeadOccur и Regenerate (или хотя бы не изменять значения)
     * исправить проблему #45 (потерянные участники, владелец)
-    * improve handling of invites
-    * check capabilities.alarms.maxCount and capabilities.attachments.supported
+    * улучшить обработку приглашений
+    * проверять capabilities.alarms.maxCount and capabilities.attachments.supported
 
 *Другие:*
 
