@@ -13,7 +13,7 @@
     * настраиваемый календарь и настраиваемая адресная книга с кнопками синхронизации
     ---------
     * разрешить устанавливать личность из электронной почты
-    * EAS: Добавить поддержку для push-синхронизации ("heartbeat/ping":https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-phone/ff459598(v=technet.10))
+    * EAS: Добавить поддержку для push-синхронизации ("пульс/пинг":https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-phone/ff459598(v=technet.10))
     ---------
     * если папка задач и событий имеет одинаковое имя (на сервере), отобразите их в один и тот же календарь Lightning (как с SOGo или с любой пользовательской настройкой)
     * добавить поддержку DeadOccur и Regenerate (или хотя бы не изменять значения)
