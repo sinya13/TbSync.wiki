@@ -19,7 +19,7 @@
     * добавить поддержку DeadOccur и Regenerate (или хотя бы не изменять значения)
     * исправить проблему #45 (потерянные участники, владелец)
     * улучшить обработку приглашений
-    * проверять capabilities.alarms.maxCount and capabilities.attachments.supported
+    * проверять capabilities.alarms.maxCount и capabilities.attachments.supported
 
 *Другие:*
 
