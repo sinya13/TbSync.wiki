@@ -13,7 +13,7 @@
     * custom calendar and custom addressbook with sync buttons
     ---------
     * allow to set email identity
-    * EAS: Add support for push sync (heartbeat/ping)
+    * EAS: Add support for push sync ("heartbeat/ping":https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-phone/ff459598(v=technet.10))
     ---------
     * if task and event folder have the same name (on the server), map them into the same lightning calendar (as with SOGo or with any custom setup)
     * add support for DeadOccur and Regenerate (or at least do not change the values)
