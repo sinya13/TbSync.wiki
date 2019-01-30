@@ -2,15 +2,15 @@ It is not possible to link existing local calendars directly to a remote account
 
 The following steps describe how to copy the local calendar "Privat" into a remote server account.
 
-Setup your account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)" is used:
+ 1. Setup your account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)" is used:
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_005.png)
 
-    Export the local Thunderbird calendar "Privat" to an iCalendar file (*.ics):
+    2. Export the local Thunderbird calendar "Privat" to an iCalendar file (*.ics):
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_001.PNG)
 
-    Import that exported iCalendar file again ...
+    3. Import that exported iCalendar file again ...
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_002.PNG)
 
