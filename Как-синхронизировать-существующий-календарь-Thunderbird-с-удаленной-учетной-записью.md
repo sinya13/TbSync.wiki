@@ -4,7 +4,7 @@ The following steps describe how to copy the local calendar "Privat" into a remo
 
     Setup your account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)" is used:
 
-!https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_005.png!
+![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_005.png)
 
     Export the local Thunderbird calendar "Privat" to an iCalendar file (*.ics):
 
