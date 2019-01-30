@@ -18,4 +18,4 @@
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_005.PNG)
 
-After the import has finished sync the account and verify on the server (or on another client) that all events are indeed available in the remote account. If so then you can hide the original local calendar and only work with the server calendar from then on. All local changes to the TbSync calendar will by synced to the server and will be available to other clients as well.
+После завершения импорта синхронизируйте учетную запись и проверьте на сервере (или на другом клиенте), что все события действительно доступны в удаленной учетной записи. Если это так, то вы можете скрыть оригинальный локальный календарь и с этого момента работать только с календарем сервера. Все локальные изменения в календаре TbSync будут синхронизированы с сервером и будут доступны и другим клиентам.
