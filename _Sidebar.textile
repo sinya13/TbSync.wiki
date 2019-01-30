@@ -11,7 +11,7 @@ TbSync
 Провайдеры
 
     * "CalDAV & CardDAV":https://github.com/jobisoft/DAV-4-TbSync/wiki/About:-Provider-for-CalDAV-&-CardDAV
-    * "Exchange ActiveSync":https://github.com/jobisoft/EAS-4-TbSync/wiki/About:-Provider-for-Exchange-ActiveSync
+    * "Exchange ActiveSync":https://github.com/sinya13/EAS-4-TbSync/wiki/%D0%9E-Provider-for-Exchange-ActiveSync
 
 Руководства
 
