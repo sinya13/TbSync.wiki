@@ -1,8 +1,8 @@
-It is not possible to link existing local calendars directly to a remote account. You have to copy them into the remote account. Thunderbird provides convenient export/import functions to perform the required copy task. Once the calendar has been synced to the remote server, you can remove or hide the original local calendar and only work with the server version in the future.
+Невозможно связать существующие локальные календари напрямую с удаленной учетной записью. Вы должны скопировать их в удаленную учетную запись. Thunderbird предоставляет удобные функции экспорта / импорта для выполнения требуемой задачи копирования. После синхронизации календаря с удаленным сервером вы можете удалить или скрыть исходный локальный календарь и работать только с версией сервера в будущем.
 
-The following steps describe how to copy the local calendar "Privat" into a remote server account.
+Следующие шаги описывают, как скопировать локальный календарь "Privat" в учетную запись удаленного сервера.
 
- 1. Setup your account in the TbSync account manager and subscribe the calendar you want to sync your local Thunderbird calendar to. In this example "Kalender (Outlook)" is used:
+ 1. Настройте свой аккаунт в диспетчере аккаунтов TbSync и подпишитесь на календарь, с которым вы хотите синхронизировать свой локальный календарь Thunderbird. В этом примере «Kalender (Outlook)» используется:
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_005.png)
 
