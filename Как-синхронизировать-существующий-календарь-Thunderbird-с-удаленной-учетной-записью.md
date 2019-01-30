@@ -2,19 +2,19 @@
 
 Следующие шаги описывают, как скопировать локальный календарь "Privat" в учетную запись удаленного сервера.
 
- 1. Настройте свой аккаунт в диспетчере аккаунтов TbSync и подпишитесь на календарь, с которым вы хотите синхронизировать свой локальный календарь Thunderbird. В этом примере «Kalender (Outlook)» используется:
+ 1. Настройте свой аккаунт в диспетчере аккаунтов TbSync и подпишитесь на календарь, с которым вы хотите синхронизировать свой локальный календарь Thunderbird. В этом примере используется «Kalender (Outlook)»:
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/TbSync_005.png)
 
-    2. Export the local Thunderbird calendar "Privat" to an iCalendar file (*.ics):
+    2. Экспортируйте локальный календарь Thunderbird "Privat" в iCalendar файл (*.ics):
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_001.PNG)
 
-    3. Import that exported iCalendar file again ...
+    3. Импортируйте, что ранее было экспортировано в iCalendar файл обратно ...
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_002.PNG)
 
-... and choose the desired remote calendar as the target:
+... и выберите нужный удаленный календарь в качестве цели:
 
 ![](https://raw.githubusercontent.com/jobisoft/TbSync/master/screenshots/ExportImport_005.PNG)
 
